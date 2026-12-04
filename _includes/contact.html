@@ -8,7 +8,7 @@
     <!-- Contact channel cards -->
     <div class="row contact-cards-row">
 
-      <div class="col-md-5 col-sm-6">
+      <div class="col-md-4 col-sm-6">
         <div class="contact-channel-card">
           <div class="contact-icon"><i class="fa fa-envelope"></i></div>
           <h3>General Inquiries</h3>
@@ -17,7 +17,7 @@
         </div>
       </div>
 
-      <div class="col-md-5 col-sm-6">
+      <div class="col-md-4 col-sm-6">
         <div class="contact-channel-card">
           <div class="contact-icon"><i class="fa-brands fa-slack"></i></div>
           <h3>Slack Community</h3>
@@ -25,6 +25,17 @@
           <a class="btn-contact" href="mailto:cseg-officers@umich.edu?subject=CSEG%20Slack%20invite%20request">Request an invite</a>
         </div>
       </div>
+
+      {% if site.suggestion_form_url and site.suggestion_form_url != "" %}
+      <div class="col-md-4 col-sm-6">
+        <div class="contact-channel-card">
+          <div class="contact-icon"><i class="fa fa-lightbulb"></i></div>
+          <h3>Anonymous Suggestions</h3>
+          <p>Have an idea or a concern you&rsquo;d rather share anonymously? Tell us through our suggestions form (UMich login required).</p>
+          <a class="btn-contact" href="{{ site.suggestion_form_url }}" target="_blank" rel="noopener">Share a suggestion</a>
+        </div>
+      </div>
+      {% endif %}
 
     </div>
 

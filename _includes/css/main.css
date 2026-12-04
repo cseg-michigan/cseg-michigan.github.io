@@ -138,30 +138,25 @@ hr.star-light { border-top-color: var(--maize); }
   }
 }
 
-/* Boxed "Suggestions" nav link */
-.navbar-default .nav li.nav-suggestions a {
+/* Boxed "Have a suggestion?" nav link. The link keeps the same padding as the
+   other tabs so its text sits on their baseline; the box is drawn on the inner
+   span, with negative margins so it takes up no extra room. */
+.navbar-default .nav li.nav-suggestions a { color: var(--maize); }
+.navbar-default .nav li.nav-suggestions a span {
+  display: inline-block;
+  padding: 4px 10px;
+  margin: -6px -12px;
   border: 2px solid var(--maize);
   border-radius: 6px;
-  color: var(--maize);
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
-.navbar-default .nav li.nav-suggestions a:hover,
-.navbar-default .nav li.nav-suggestions a:focus {
+.navbar-default .nav li.nav-suggestions a:hover span,
+.navbar-default .nav li.nav-suggestions a:focus span {
   background: var(--maize);
   color: var(--navy, #00274c);
 }
 @media (min-width: 768px) {
-  .navbar-default .nav li.nav-suggestions a {
-    padding-top: 6px;
-    padding-bottom: 6px;
-    margin-top: 9px;
-    margin-right: 8px;
-  }
-}
-@media (max-width: 767px) {
-  .navbar-default .nav li.nav-suggestions a {
-    display: inline-block;
-    margin: 6px 0 6px 15px;
-  }
+  .navbar-default .nav li.nav-suggestions { margin-left: 8px; }
 }
 
 .navbar-default .navbar-toggle {
